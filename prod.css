@@ -1,0 +1,16 @@
+p{color: rgb(60, 255, 0);}
+body{background-color: coral;}
+#logo{float :right ; height: 12px;}
+body{
+    border:5px ; margin:12px ; width: 1200px;
+}
+header{border: 2px solid black;}
+#search{display: inline-block;
+margin-top: 30px;
+margin-left: 30px;}
+search form input {height: 30px;}
+#go {background-color: blue;
+color: green;
+font-size: 16px;}
+#go:hover{background-color: brown;
+font-family: Verdana, Geneva, Tahoma, sans-serif;}
