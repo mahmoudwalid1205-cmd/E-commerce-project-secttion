@@ -3,7 +3,7 @@
 body{ border: 5px;  background-image: url(BG.jpeg) ; margin: 30px; width:auto}
 #search{display: inline-block;
 margin-top: 30px solid;
-margin-left: 400px;}
+margin-left:100px;}
 #mt{width: 80%; text-align: center;
     justify-content: center; padding: 2px; border: 2px slategrey solid; 
    padding: 4px
